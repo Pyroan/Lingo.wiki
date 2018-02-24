@@ -1,4 +1,3 @@
-# Commands
 Commands can be invoked using either `!` or `L!` as a prefix. `L!` is only necessary if another bot on your server uses a command with the same name.
 
 Each command below lists a usage. The format is described here:
