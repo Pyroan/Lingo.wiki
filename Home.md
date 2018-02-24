@@ -1,3 +1,4 @@
+![Image not found: Logo :(](https://image.ibb.co/hEbW3H/lingo_github_logo.png)
 # About
 Lingo was originally created by [Collector](https://github.com/Mexech) in 2017 to help manage the ["Language Practice and Learning"](https://discord.gg/VFaxBrr) Discord server. After Collector left the server, the moderators decided to rebuild Lingo cleaner, stronger, and more user-friendly. This was the result.
 
