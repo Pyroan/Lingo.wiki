@@ -3,6 +3,8 @@ Welcome to the Lingo wiki!
 Lingo was originally created by [Collector](https://github.com/Mexech) in 2017 to help manage the ["Language Practice and Learning"](https://discord.gg/VFaxBrr) discord server. After Collector left the server, the moderators decided to rebuild Lingo cleaner, stronger, and more user-friendly. This was the result.
 
 Lingo is mainly used to handle server roles related to language learning. Users are able to add roles for languages they've acquired and specify their proficiencies in each. He also contains a few mod tools, and there are a few secret features still waiting to be implemented.
+
+**If you want Lingo on your server:** Sorry, but he isn't really designed for that yet. You can try it if you'd like, but results are not guaranteed.
 # Language Roles
 Lingo adds language roles to servers as they are requested using [`L!lang`](https://github.com/Pyroan/Lingo/wiki/Commands#lang). No role is longer than 5 characters, so as to avoid cluttering.
 
