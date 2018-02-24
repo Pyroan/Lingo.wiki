@@ -10,7 +10,7 @@ Each command below lists a usage. The format is described here:
 ### Lang
 **Usage:** `L!lang [add|remove] [fluent|conversational|learning] <language name|ISO639 code>`
 
-Adds or removes your role for the given language and proficiency. If the role doesn't already exist on the server, Lingo will create a new one. For more information on language roles, please see [[Language Roles|Home]](#language-roles)
+Adds or removes your role for the given language and proficiency. If the role doesn't already exist on the server, Lingo will create a new one. For more information on language roles, please see [https://github.com/Pyroan/Lingo/wiki](#language-roles)
 ### Langs
 **Usage:** `L!langs *<user>`
 
