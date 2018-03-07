@@ -22,7 +22,7 @@ For more information on these, please see [Language Proficiencies](#language-pro
 * `[EN]` - The user considers themselves fluent in English
 
 # Nationality Roles
-Users have the option to set a role representing their country of origin using [`L!nationality`](https://github.com/Pyroan/Lingo/wiki/Commands#nationality). Lingo does not create these roles, they must be created by a moderator so that they can be given a customized color.
+Users have the option to set a role representing their country of origin using [`L!nationality`](https://github.com/Pyroan/Lingo/wiki/Commands#nationality). Lingo does not create these roles; they must be created by a moderator so that they can be given a customized color.
 
 # Language Proficiencies
 Lingo tracks three different proficiencies, each one roughly corresponding to [CEFR](https://en.wikipedia.org/wiki/Common_European_Framework_of_Reference_for_Languages#Common_reference_levels) reference levels:
