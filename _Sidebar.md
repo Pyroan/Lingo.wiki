@@ -8,6 +8,7 @@
       * [Lang](https://github.com/Pyroan/Lingo/wiki/Commands#lang)
       * [Langs](https://github.com/Pyroan/Lingo/wiki/Commands#langs)
       * [Nationality](https://github.com/Pyroan/Lingo/wiki/Commands#nationality)
+      * [Verify](https://github.com/Pyroan/Lingo/wiki/Commands#verify)
       * [Lookup](https://github.com/Pyroan/Lingo/wiki/Commands#lookup)
       * [List](https://github.com/Pyroan/Lingo/wiki/Commands#list)
    * [Just For Fun](https://github.com/Pyroan/Lingo/wiki/Commands#just-for-fun)
