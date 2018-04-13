@@ -27,6 +27,10 @@ Prints languages the given user has added to their roles, as well as their profi
 Assigns your nationality role. `country` can be the country's name in either it's official language or English, or it may be the demonym itself. Lingo does not add new nationality roles to the server. If the one requested doesn't exist, it must be created by a Moderator so it can be given a customized color. For more information on nationality roles, please see [Nationality Roles](https://github.com/Pyroan/Lingo/wiki#nationality-roles)
 
 **Known bugs:** Lingo sometimes gets confused and forgets to remove your original nationality role if you change it. If this happens, running the command again seems to do the trick.
+### Verify
+**Usage:** `L!verify`
+
+An alternative to `L!nationality` for those who want to keep their country of origin private, but still like having fancy roles. Adds a simple "Verified" role, if one is available on the server.
 ### Lookup
 **Usage:** `L!lookup <query>`
 
