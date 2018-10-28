@@ -36,7 +36,7 @@ An alternative to `L!nationality` for those who want to keep their country of or
 
 *Aliases: `iso`, `search`, `whatis`*
 
-Searches Lingo's brain for languages that contain `query`. Exact matches are printed first, so if see an ISO code you don't recognize, this is the way to find it!
+Searches Lingo's brain for languages that contain `query`. Exact matches are printed first, so if you see an ISO code you don't recognize, this is the way to find it!
 ### List
 **Usage:** `L!list [nationalities|languages]`
 
